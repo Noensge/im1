@@ -1,6 +1,7 @@
 
 :root {
     /* Grundfarben */
+    /*--blabla: ist immer eine CSS Variable, auch zu verstehen als eigene Eigenschaft*/
     --navy: #002060;
     --navy-deep: #001a52;
     --navy-night: #00123a;
@@ -10,6 +11,8 @@
     --white: #ffffff;
 
     /* Rollen – Hell */
+    /*var() liest den Wert einer Variable */
+    /*mit card sind die Kästchen auf der Starterseite gemeint mit den Informationen über Volleyball*/
     --page-bg: var(--cream);
     --heading: var(--navy);
     --text: var(--navy);
@@ -27,14 +30,15 @@
     --contact-title: var(--navy);
 
     /* Typografie */
+    /* weitere Schriften wie Arial sind als Notfall da, falls die Webseite die eigentlichen Schriften nicht übernimmt*/
     --font-display: 'Bricolage Grotesque', 'Arial Black', Arial, sans-serif;
     --font-body: 'Inter', Arial, Helvetica, sans-serif;
 
     /* Layout */
-    --container: 1048px;
-    --gutter: 16px;
-    --header-h: 58px;
-    --radius: 4px;
+    --container: 1048px; /*maximale Breite*/
+    --gutter: 16px; /*Abstand am Rand und zwischen den Spalten*/
+    --header-h: 58px; /*Höhe des Headers*/
+    --radius: 4px; /*Eckenrundung für Felder*/
 }
 
 [data-theme="dark"] {
@@ -55,17 +59,18 @@
     color-scheme: dark;
 }
 
-/* ---------- Basis ---------- */
+/*Basis */
+/*tbc*/
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
-
+/*scroll-padding ist Polsterung beim scrollen, also wenn man irgendwo hin navigiert lässt er oben die 16px platz*/
 html {
     scroll-padding-top: calc(var(--header-h) + 16px);
 }
-
+/*margin = Aussenabstand*/
 body {
     margin: 0;
     min-height: 100vh;
@@ -76,7 +81,6 @@ body {
     font-family: var(--font-body);
     font-size: 17px;
     line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
     transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -92,7 +96,7 @@ img, svg {
     display: block;
     max-width: 100%;
 }
-
+/*a= Anker, inherit= Farbe wird vom Elternelement übernommen*/
 a {
     color: inherit;
 }
@@ -107,7 +111,7 @@ a {
 .accent {
     color: var(--yellow);
 }
-
+/*mit skip-link können Nutzer das Menü überspringen*/
 .skip-link {
     position: absolute;
     left: -9999px;
@@ -124,11 +128,6 @@ a {
     left: 16px;
 }
 
-:focus-visible {
-    outline: 3px solid var(--yellow);
-    outline-offset: 2px;
-}
-
 /* Kleine Grossbuchstaben-Beschriftung ("Erfunden", "Ball" …) */
 .eyebrow {
     font-family: var(--font-body);
@@ -139,7 +138,7 @@ a {
     text-transform: uppercase;
 }
 
-/* ---------- Buttons ---------- */
+/*Buttons*/
 .btn {
     display: inline-flex;
     align-items: center;
@@ -166,16 +165,12 @@ a {
     color: var(--navy);
 }
 
-.btn--primary:hover {
-    filter: brightness(1.06);
-}
-
 .btn--outline {
     background: transparent;
     border: 2px solid var(--outline-btn-border);
     color: var(--outline-btn-text);
 }
-
+/*Java Script setzt is done zum Beispiel nach dem kopieren*/
 .btn--outline.is-done {
     background: var(--yellow);
     border-color: var(--yellow);
@@ -188,7 +183,8 @@ a {
     font-size: 14px;
 }
 
-/* ---------- Header ---------- */
+/*Header*/
+/*z-index = liegt vor dem Inhalt, dass beim scrollen nichts drüber rutscht*/
 .site-header {
     position: sticky;
     top: 0;
@@ -219,8 +215,6 @@ a {
     border-radius: 50%;
     background: var(--yellow);
     box-shadow: 10px 0 0 -2px var(--periwinkle);
-    position: relative;
-    z-index: 1;
 }
 
 .logo__text {
@@ -231,7 +225,7 @@ a {
     text-transform: uppercase;
     line-height: 1.6;
 }
-
+/*ul = unorderd List also eine Liste ohne Nummern*/
 .main-nav ul {
     display: flex;
     align-items: center;
@@ -263,7 +257,7 @@ a {
     background: var(--yellow);
     color: var(--navy);
 }
-
+/*toggle heisst Kippschalter/Umschalter*/
 .theme-toggle {
     flex: none;
     display: grid;
@@ -275,27 +269,16 @@ a {
     border-radius: 50%;
     background: transparent;
     color: var(--cream);
-    font-family: Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1;
     cursor: pointer;
     transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
-.theme-toggle:hover {
-    border-color: var(--cream);
-    background: rgba(242, 241, 239, 0.08);
-}
-
-.theme-toggle svg {
-    transition: transform 0.3s ease;
-}
-
+/*rotate = der Ball dreht sich um 180 Grad*/
 [data-theme="dark"] .theme-toggle svg {
     transform: rotate(180deg);
 }
 
-/* ---------- Footer ---------- */
+/*Footer*/
 .site-footer {
     background: var(--navy);
     color: var(--cream);
@@ -310,17 +293,16 @@ a {
     gap: 16px;
     min-height: 66px;
 }
-
+/*brand steht für den Markennamen*/
 .site-footer__brand {
     color: var(--periwinkle);
-    margin-right: 60px; /* wie im Design leicht vom Rand abgesetzt */
 }
 
-/* ==========================================================================
-   Startseite
-   ========================================================================== */
+/* Startseite */
+/*hero = auffälliger Eröffnungsbereich*/
 .hero {
     background: var(--navy);
+    /*alles was über den Kasten hinausgeht wird abgeschnitten*/
     overflow: hidden;
 }
 
@@ -364,12 +346,12 @@ a {
     transform-origin: 225px 225px;
     animation: ball-rotate 14s linear infinite;
 }
-
+/* das @ leitet eine Sonderregel ein*/
 @keyframes ball-rotate {
     to { transform: rotate(360deg); }
 }
 
-/* Schatten unter dem Ball (Gradient + Blur aus Figma) */
+/* Schatten unter dem Ball */
 .ball-shadow {
     position: absolute;
     left: 50%;
@@ -379,19 +361,6 @@ a {
     transform: translateX(-50%);
     background: radial-gradient(ellipse at center, rgba(0, 8, 30, 0.55) 0%, rgba(0, 8, 30, 0) 70%);
     filter: blur(5px);
-    animation: shadow-pulse 14s ease-in-out infinite;
-}
-
-@keyframes shadow-pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.8; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .ball-spin,
-    .ball-shadow {
-        animation: none;
-    }
 }
 
 /* Meilensteine (gelbes Band) */
@@ -723,7 +692,6 @@ a {
 .form__field textarea:focus {
     outline: none;
     border-color: var(--yellow);
-    box-shadow: 0 0 0 3px rgba(248, 184, 0, 0.3);
 }
 
 .form .btn {
@@ -741,11 +709,6 @@ a {
     margin-top: 14px;
 }
 
-.legal a {
-    text-decoration-color: var(--yellow);
-    text-underline-offset: 3px;
-}
-
 /* ==========================================================================
    Responsive
    ========================================================================== */
@@ -756,9 +719,6 @@ a {
 }
 
 @media (max-width: 760px) {
-    :root {
-        --header-h: auto;
-    }
 
     /* Header wie im Mobile-Frame: Logo, darunter Menü, darunter Umschalter */
     .site-header__inner {
@@ -784,10 +744,6 @@ a {
     .main-nav__link {
         padding: 0 12px;
         white-space: nowrap;
-    }
-
-    .main-nav li:first-child .main-nav__link:not(.is-active) {
-        padding-left: 0;
     }
 
     /* Startseite */
@@ -824,7 +780,6 @@ a {
     .milestone__text {
         max-width: none;
         margin-top: 4px;
-        font-size: 16.9px;
     }
 
     .facts {
@@ -893,7 +848,4 @@ a {
         font-size: 16px;
     }
 
-    .site-footer__brand {
-        margin-right: 0;
-    }
 }
