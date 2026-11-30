@@ -1,10 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt - Volleyball</title>
+    <link rel="stylesheet" href="assets/css/style.css"
 </head>
+
 <body>
+<header class="site-header">
+    <a class="logo" href="index.html">Volleyball</a>
+
+    <nav class="main-nav"
+         <ul>
+             <li><a href="index.html">Start</a></li>
+             <li><a href="ueber-mich.html">Über mich</a></li>
+             <li><a href="kontakt.html" class="is-active">Kontakt</a></li>
+             <li><a href="impressum.html">Impressum</a></li>
+         </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Kontakt</h1>
+    <p>Du hast eine Frage zum Volleyball, zum Coaching oder zur dieser Seite? Schreib mir.</p>
+    <h2>E-Mail</h2>
+    <p><a href="mailto:noe.birchmeier@students.fhgr.ch">noe.birchmeier@students.fhgr.ch</a></p>
+
+    <form action="mailto:noe.birchmeier@students.fhgr.ch" method="post" enctype="text/plain"></form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="nachricht">Nachricht</label>
+    <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+
+    <button type="submit">Senden</button>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 Noé Birchmeier</p>
+</footer>
 
 </body>
 </html>
