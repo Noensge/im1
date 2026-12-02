@@ -1,46 +1,79 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-   <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kontakt - Volleyball</title>
-    <link rel="stylesheet" href="assets/css/style.css"
+    <title>Kontakt – Volleyball</title>
+
+    <!-- Schriften aus Figma: Bricolage Grotesque + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Unser Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-<header class="site-header">
-    <a class="logo" href="index.html">Volleyball</a>
 
-    <nav class="main-nav"
-         <ul>
-             <li><a href="index.html">Start</a></li>
-             <li><a href="ueber-mich.html">Über mich</a></li>
-             <li><a href="kontakt.html" class="is-active">Kontakt</a></li>
-             <li><a href="impressum.html">Impressum</a></li>
-         </ul>
-    </nav>
+<!-- ===== KOPFZEILE ===== -->
+<header class="kopfzeile">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <span class="logo-punkt"></span>
+            Volleyball
+        </a>
+
+        <nav class="menu">
+            <a href="index.html">Start</a>
+            <a href="ueber-mich.html">Über mich</a>
+            <a href="kontakt.html" class="aktiv">Kontakt</a>
+            <a href="impressum.html">Impressum</a>
+        </nav>
+
+        <button class="modus-knopf">◐</button>
+    </div>
 </header>
 
-<main>
-    <h1>Kontakt</h1>
-    <p>Du hast eine Frage zum Volleyball, zum Coaching oder zur dieser Seite? Schreib mir.</p>
-    <h2>E-Mail</h2>
-    <p><a href="mailto:noe.birchmeier@students.fhgr.ch">noe.birchmeier@students.fhgr.ch</a></p>
+<!-- ===== TITEL ===== -->
+<section class="seiten-titel">
+    <div class="container">
+        <h1 class="titel-schrift">Kon<span class="gelb">takt</span></h1>
+        <p>Du hast eine Frage zum Volleyball, zum Coaching oder zu dieser Seite? Schreib mir.</p>
+    </div>
+</section>
 
-    <form action="mailto:noe.birchmeier@students.fhgr.ch" method="post" enctype="text/plain"></form>
-    <label for="name">Name</label>
-    <input type="text" id="name" name="name" required>
+<!-- ===== KONTAKT-BOX ===== -->
+<section class="seiten-inhalt">
+    <div class="container">
+        <div class="box">
+            <h2 class="titel-schrift">E-Mail</h2>
 
-    <label for="nachricht">Nachricht</label>
-    <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+            <div class="email-zeile">
+                <span class="email-adresse">noe.birchmeier@students.fhgr.ch</span>
+                <button class="button-rand">Adresse kopieren</button>
+            </div>
 
-    <button type="submit">Senden</button>
-    </form>
-</main>
+            <form class="formular">
+                <label for="name">Name</label>
+                <input type="text" id="name">
 
-<footer>
-    <p>© 2026 Noé Birchmeier</p>
+                <label for="nachricht">Nachricht</label>
+                <textarea id="nachricht"></textarea>
+
+                <button type="button" class="button-gelb">Formular senden</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FUSSZEILE ===== -->
+<footer class="fusszeile">
+    <div class="container">
+        <span>© 2026 Noé Birchmeier</span>
+        <span class="fusszeile-rechts">Volleyball</span>
+    </div>
 </footer>
+
+<!-- JavaScript für den Hell/Dunkel-Modus -->
+<script src="assets/js/script.js"></script>
 
 </body>
 </html>

@@ -1,10 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Impressum – Volleyball</title>
+
+    <!-- Schriften aus Figma: Bricolage Grotesque + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Unser Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+
+<!-- ===== KOPFZEILE ===== -->
+<header class="kopfzeile">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <span class="logo-punkt"></span>
+            Volleyball
+        </a>
+
+        <nav class="menu">
+            <a href="index.html">Start</a>
+            <a href="ueber-mich.html">Über mich</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="impressum.html" class="aktiv">Impressum</a>
+        </nav>
+
+        <button class="modus-knopf">◐</button>
+    </div>
+</header>
+
+<!-- ===== TITEL ===== -->
+<section class="seiten-titel">
+    <div class="container">
+        <h1 class="titel-schrift">Impres<span class="gelb">sum</span></h1>
+    </div>
+</section>
+
+<!-- ===== IMPRESSUM-BOX ===== -->
+<section class="seiten-inhalt">
+    <div class="container">
+        <div class="box impressum-text">
+            <p>
+                <strong>Verantwortlich für diese Seite</strong><br>
+                Noé Birchmeier<br>
+                Hochrüti 4<br>
+                6005 Luzern, Schweiz
+            </p>
+            <p>
+                <strong>Kontakt</strong><br>
+                E-Mail: noe.birchmeier@students.fhgr.ch
+            </p>
+            <p>
+                <strong>Haftungsausschluss</strong><br>
+                Diese Seite ist ein privates Projekt. Die Inhalte wurden mit Sorgfalt erstellt, für Richtigkeit und Aktualität wird keine Gewähr übernommen. Der dargestellte Ball ist eine eigene Illustration und steht in keiner Verbindung zur Marke Mikasa.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FUSSZEILE ===== -->
+<footer class="fusszeile">
+    <div class="container">
+        <span>© 2026 Noé Birchmeier</span>
+        <span class="fusszeile-rechts">Volleyball</span>
+    </div>
+</footer>
+
+<!-- JavaScript für den Hell/Dunkel-Modus -->
+<script src="assets/js/script.js"></script>
 
 </body>
 </html>
