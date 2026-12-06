@@ -28,13 +28,13 @@ body {
 h1, h2, h3, p {
     margin: 0;
 }
-
+/* a= alle Links, inherit = Link übernimmt die Farbe darum herum*/
 a {
     color: inherit;
     text-decoration: none;
 }
 
-/* Inhalt mittig, maximal 1048px breit */
+/* container = Inhalt-Kiste, auto macht das die Kiste zentriert wird*/
 .container {
     max-width: 1080px;
     margin: 0 auto;
@@ -46,7 +46,7 @@ a {
     color: #f8b800;
 }
 
-/* Grosse Titel-Schrift */
+/* Grosse Titel-Schrift, uppercase = Grossbuchstaben */
 .titel-schrift {
     font-family: 'Bricolage Grotesque', Arial, sans-serif;
     font-weight: 700;
@@ -67,7 +67,7 @@ a {
 .kopfzeile {
     background-color: #002060;
 }
-
+/* Kiste innerhalb der Kopfzeile, flex = alle Kinder (Logo, Menü) stehen nebeneinander*/
 .kopfzeile .container {
     display: flex;
     align-items: center;
@@ -85,14 +85,14 @@ a {
     text-transform: uppercase;
 }
 
-/* Gelber Punkt mit hellblauem Punkt dahinter */
+/* Gelber Punkt mit hellblauem Punkt dahinter, border-radius = 50% macht aus einem Quadrat einen Kreis */
 .logo-punkt {
     width: 16px;
     height: 16px;
     margin-right: 10px;
     border-radius: 50%;
     background-color: #f8b800;
-    box-shadow: 10px 0 0 -2px #6b83c3;
+
 }
 
 .menu {
@@ -100,7 +100,7 @@ a {
     gap: 4px;
     margin-right: 18px;
 }
-
+/* menu a = alle Links im Menu, padding bestimmt die grosse der gelben Pille*/
 .menu a {
     padding: 7px 14px;
     border-radius: 20px;
@@ -135,7 +135,7 @@ a {
     color: #f2f1ef;
     font-size: 14px;
 }
-
+/* justify content = Bestimmt wie der Inhalt verteilt werden soll*/
 .fusszeile .container {
     display: flex;
     justify-content: space-between;
@@ -152,6 +152,7 @@ a {
 /* ---------- Buttons ---------- */
 
 /* Gelber Button ("Mehr über mich", "Formular senden") */
+/* inline-block = Element bleibt in der Zeile durch das funktioniert das Padding erst richtig*/
 .button-gelb {
     display: inline-block;
     padding: 12px 24px;
@@ -182,7 +183,7 @@ a {
    STARTSEITE
    ========================================= */
 
-/* Blauer Bereich mit Ball */
+/* Blauer Bereich mit Volleyball */
 .start-oben {
     padding: 56px 0 150px;
     background-color: #002060;
@@ -195,15 +196,14 @@ a {
     line-height: 80px;
     letter-spacing: -2.5px;
 }
-
+/* block= Bild als eigene Zeile, nötig damit margin: auto es zentriert*/
 .ball {
     display: block;
     width: 450px;
     max-width: 100%;
     margin: 18px auto 0;
-    filter: drop-shadow(0 18px 22px rgba(0, 8, 30, 0.45));
 }
-
+/* radial-gradient = runder Farbverlauf: Mitte dunkel 55%, bei 70% durchsichtig*/
 /* Schatten unter dem Ball */
 .ball-schatten {
     width: 324px;
@@ -261,7 +261,7 @@ a {
 .untertitel {
     color: #4a5b8c;
 }
-
+/* grid-template-columns = Spalten Vorlage 4 gleich breite Spalten*/
 .karten {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
