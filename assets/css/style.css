@@ -375,26 +375,27 @@ a {
 
 
 /* ---------- Über mich: Zeitstrahl ---------- */
-
+/*List Style: none = keine Nummerierung/Aufzählungszeichen*/
 .zeitstrahl {
     margin: 0 0 0 7px;
     padding: 0;
     border-left: 2px solid #6b83c3;
     list-style: none;
 }
-
+/*relative = Bezugspunkt für den kleinen Ball*/
 .station {
     position: relative;
     display: flex;
     padding-left: 39px;
     padding-bottom: 28px;
 }
-
+/* last-child = das letzte Kind, also die letzte Station */
 .station:last-child {
     padding-bottom: 0;
 }
 
 /* Kleiner Ball auf der Linie */
+/*position absolute = Ball wird frei platziert, gemessen ab der Station relative (Bezugspunkt)*/
 .station-icon {
     position: absolute;
     top: 0;
@@ -404,7 +405,7 @@ a {
     border-radius: 50%;
     box-shadow: 0 0 0 4px #f2f1ef;
 }
-
+/*flex shrink 0 = nicht schrumpfen, auch wenn der Platz knapp wird*/
 .station-jahr {
     width: 175px;
     flex-shrink: 0;
@@ -415,7 +416,7 @@ a {
 }
 
 .station-karte {
-    flex: 1;
+    flex: 1; /* flex 1 bedeutet das der ganze restliche Platz von der Karte übernommen wird */
     padding: 16px 20px 19px;
     border: 1px solid rgba(0, 32, 96, 0.16);
     border-radius: 4px;
@@ -434,19 +435,19 @@ a {
 
 
 /* ---------- Kontakt ---------- */
-
+/*Titel "E-Mail" in der weissen Box*/
 .box h2 {
     font-size: 22px;
     line-height: 25px;
 }
-
+/* E-Mail Kästchen und Button nebeneinander*/
 .email-zeile {
     display: flex;
     align-items: center;
     gap: 14px;
     margin-top: 7px;
 }
-
+/* graue Kästchen mit der E-Mail-Adresse*/
 .email-adresse {
     padding: 8px;
     border: 1px solid rgba(0, 32, 96, 0.16);
@@ -455,7 +456,7 @@ a {
     font-size: 16px;
     font-weight: 700;
 }
-
+/* display: block = Beschriftung bekommt eine eigene Zeile, steht also über dem Feld statt daneben*/
 .formular label {
     display: block;
     margin-top: 16px;
@@ -463,7 +464,7 @@ a {
     font-size: 16px;
     font-weight: 700;
 }
-
+/* hier das Komma dazwischen, dass beide Felder (Name und Nachricht) angesprochen sind */
 .formular input,
 .formular textarea {
     display: block;
@@ -480,19 +481,19 @@ a {
 .formular input {
     height: 52px;
 }
-
+/* resize: none = Grösse ändern verboten*/
 .formular textarea {
     height: 148px;
     resize: none;
 }
-
+/* Abstand zwischen Textfeld und Button "Formular senden" */
 .formular .button-gelb {
     margin-top: 16px;
 }
 
 
 /* ---------- Impressum ---------- */
-
+/* p + p = ein Absatz, der direkt nach einem anderen Absatz kommt*/
 .impressum-text p + p {
     margin-top: 14px;
 }
@@ -574,12 +575,13 @@ body.dunkel .formular textarea {
 
 
 /* =========================================
-   HANDY (schmaler als 760px)
+   HANDY ANSICHT
    ========================================= */
-
+/* @media = eine Bedingung für Bildschirme*/
 @media (max-width: 760px) {
 
     /* Kopfzeile: Logo, darunter Menü, darunter Knopf */
+    /* flex wrap = Was nicht in die Zeile passt, rutscht in die nächste */
     .kopfzeile .container {
         flex-wrap: wrap;
         height: auto;
@@ -632,7 +634,7 @@ body.dunkel .formular textarea {
         font-size: 46px;
         line-height: 52px;
     }
-
+    /* max-width: none = keine Breitenbegrenzung mehr */
     .geschichte-spalte p {
         max-width: none;
         margin-top: 4px;
@@ -642,7 +644,7 @@ body.dunkel .formular textarea {
         font-size: 40px;
         line-height: 44px;
     }
-
+    /* 1fr = nur noch eine Spalte */
     .karten {
         grid-template-columns: 1fr;
         margin-top: 20px;
